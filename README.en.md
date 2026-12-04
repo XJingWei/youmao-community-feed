@@ -8,4 +8,6 @@ Use Node.js 22.18+ (22.x) or 24.12+. Run `npm ci` and `npm run dev`. Run `npm te
 
 The demo is maintained by Youmao Community. See the companion [events API](https://github.com/XJingWei/youmao-community-events-api) and [content moderation toolkit](https://github.com/XJingWei/youmao-content-moderation).
 
+[Youmao product site](https://www.chongyou.info/) · [Visit the Youmao web demo](https://www.youmao.pro/) · [Product screenshots](README.md#项目截图) · [WeChat contact](README.md#项目演示)
+
 [MIT license](LICENSE)
