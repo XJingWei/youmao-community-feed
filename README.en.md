@@ -1,5 +1,7 @@
 # Youmao Community Feed
 
+The Youmao Community product uses uni-app for its Android, iOS, WeChat Mini Program, and H5 clients, with a Java Spring Boot microservices backend.
+
 An open-source Vue 3 and Vite frontend for a community feed, forum, or interest group. Filter by topic, publish text posts, like and comment on posts, and load older posts with cursor pagination. This demo stores data in your browser.
 
 [Youmao official website](https://www.chongyou.info/) · [中文](README.md)
